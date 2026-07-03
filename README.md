@@ -107,6 +107,3 @@ For coursework extensions, consider these public datasets:
 - **UNSW-NB15** — Network intrusion (can extract volume features)
 - **CICIDS2017** — Flow-level network data
 
-## License
-
-MIT — free for academic and personal use.
