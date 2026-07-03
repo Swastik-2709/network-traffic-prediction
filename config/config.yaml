@@ -1,0 +1,26 @@
+data:
+  raw_path: "data/network_traffic.csv"
+  processed_path: "data/processed_traffic.csv"
+  n_samples: 10000
+  start_date: "2024-01-01"
+  freq: "5min"
+
+features:
+  target_column: "bytes_total"
+  lag_features: [1, 2, 3, 6, 12, 24, 48]
+  rolling_windows: [6, 12, 24]
+
+model:
+  test_size: 0.2
+  validation_size: 0.1
+  random_state: 42
+  lstm:
+    lookback: 48
+    epochs: 30
+    batch_size: 32
+    units: 64
+
+output:
+  models_dir: "models"
+  figures_dir: "outputs/figures"
+  metrics_path: "outputs/metrics.json"
